@@ -39,6 +39,10 @@ Xcode 명령어 도구가 필요해요.
 
 `./test.sh`로 테스트를 돌려요.
 
+## 라이선스
+
+[MIT](LICENSE)
+
 ---
 
 [Claude Code](https://claude.com/claude-code)로 만들었어요.

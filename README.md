@@ -39,6 +39,10 @@ You need the Xcode command line tools.
 
 `./test.sh` runs the tests.
 
+## License
+
+[MIT](LICENSE)
+
 ---
 
 Built with [Claude Code](https://claude.com/claude-code).
