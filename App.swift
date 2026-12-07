@@ -563,9 +563,9 @@ struct SideRow: View {
             HStack(spacing: 10) {
                 Image(systemName: icon).font(.system(size: 13)).frame(width: 18)
                     .foregroundStyle(selected ? Palette.teal : Palette.muted)
-                Text(title).font(.system(size: 13, weight: selected ? .semibold : .regular)).foregroundStyle(Palette.text)
+                Text(title).font(.system(size: 13, weight: selected ? .semibold : .regular)).foregroundStyle(Palette.text).lineLimit(1).layoutPriority(1)
                 Spacer()
-                Text(value).font(.system(size: 12, weight: selected ? .semibold : .regular))
+                Text(value).lineLimit(1).fixedSize().font(.system(size: 12, weight: selected ? .semibold : .regular))
                     .foregroundStyle(selected ? Palette.teal : Palette.faint).monospacedDigit()
             }
             .padding(.horizontal, 10).frame(height: 34)
@@ -765,7 +765,7 @@ struct CategoryCard: View {
         switch category {
         case .iphone:
             let b = items.filter { $0.kind == .iosBackup }.count, a = items.filter { $0.kind == .attachment }.count
-            return T("백업 \(b)개 · 첨부 \(a)개", "\(b) backups · \(a) attachments")
+            return T("백업 \(b)개 · 첨부 \(a)개", "\(b) backup\(b == 1 ? "" : "s") · \(a) attachment\(a == 1 ? "" : "s")")
         case .bigFiles: return T("1년 넘게 안 연 파일 \(items.count)개", "\(items.count) files unopened 1y+")
         case .apps: return T("180일 넘게 안 연 앱 \(r.unusedApps.count)개", "\(r.unusedApps.count) apps unused 180d+")
         case .duplicates:

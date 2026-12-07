@@ -52,7 +52,7 @@ import Foundation
         check(whenText(nextSun, now: sunNight, calendar: cal) == "12월 13일 밤 10:00", "일주일 뒤는 날짜로")
         Lang.forced = .en
         check(whenText(threeAM, now: sunNight, calendar: cal) == "Today 3:00 AM", "영어 시각")
-        check(Category.dev.name == "Developer tools", "영어 분류 이름")
+        check(Category.dev.name == "Dev tools", "영어 분류 이름")
         Lang.forced = .ko
 
         // 다음 스캔: 기본은 매주 일요일 밤 10시

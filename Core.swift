@@ -78,9 +78,9 @@ enum Category: String, CaseIterable, Identifiable {
     var name: String {
         switch self {
         case .system: return T("시스템 찌꺼기", "System junk")
-        case .dev: return T("개발 도구", "Developer tools")
+        case .dev: return T("개발 도구", "Dev tools")
         case .installers: return T("설치 파일·다운로드", "Installers")
-        case .iphone: return T("아이폰 백업·첨부", "iPhone backups")
+        case .iphone: return T("아이폰 백업·첨부", "iPhone")
         case .bigFiles: return T("오래된 큰 파일", "Old large files")
         case .apps: return T("오래 안 쓴 앱", "Unused apps")
         case .duplicates: return T("중복 파일", "Duplicates")
