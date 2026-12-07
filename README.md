@@ -23,8 +23,11 @@ Everything goes to the **Trash**. Sseuksak never deletes anything permanently an
 
 You need an Apple Silicon Mac with macOS 14 or later.
 
-1. Build it (below) and move `Sseuksak.app` to your Applications folder.
-2. To see the Trash, iPhone backups and app containers, give it **Full Disk Access** in **System Settings → Privacy & Security**.
+1. Download the zip file from [Releases](https://github.com/taeStyle/Sseuksak/releases/latest), unzip it, and move `Sseuksak.app` to your Applications folder.
+2. Open the app. It isn't signed with an Apple certificate, so macOS may block it. If it does, go to **System Settings → Privacy & Security** and click **Open Anyway**.
+3. To see the Trash, iPhone backups and app containers, give it **Full Disk Access** in **System Settings → Privacy & Security**.
+
+**Website:** [itchworks.net/en/sseuksak](https://itchworks.net/en/sseuksak)
 
 ## Build it yourself
 
