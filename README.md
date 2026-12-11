@@ -23,7 +23,7 @@ Everything goes to the **Trash**. Sseuksak never deletes anything permanently an
 
 You need an Apple Silicon Mac with macOS 14 or later.
 
-1. Download the zip file from [Releases](https://github.com/taeStyle/Sseuksak/releases/latest), unzip it, and move `Sseuksak.app` to your Applications folder.
+1. Download the DMG file from [Releases](https://github.com/taeStyle/Sseuksak/releases/latest), open it, and drag `Sseuksak.app` to the Applications folder. From then on the app tells you when a new version is out and can update itself.
 2. Open the app. It isn't signed with an Apple certificate, so macOS may block it. If it does, go to **System Settings → Privacy & Security** and click **Open Anyway**.
 3. To see the Trash, iPhone backups and app containers, give it **Full Disk Access** in **System Settings → Privacy & Security**.
 

@@ -78,6 +78,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private let dot = CALayer()
 
     func applicationDidFinishLaunching(_ n: Notification) {
+        Updates.start()
         item = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
         if let b = item.button {
             let img = NSImage(systemSymbolName: "sparkles", accessibilityDescription: T("쓱싹", "Sseuksak"))?
@@ -322,6 +323,7 @@ struct MenuView: View {
                     .keyboardShortcut("r", modifiers: .command)
                 MenuRow(icon: "gearshape", title: T("설정…", "Settings…"), keys: "⌘,", action: actions.settings)
                     .keyboardShortcut(",", modifiers: .command)
+                MenuRow(icon: "arrow.down.circle", title: Updates.title, keys: "") { Updates.check() }
             }
             Divider()
             MenuRow(icon: "power", title: T("쓱싹 종료", "Quit Sseuksak"), keys: "⌘Q") { NSApp.terminate(nil) }
