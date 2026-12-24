@@ -121,6 +121,12 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         }
     }
 
+    /// 메뉴 막대 아이콘이 가려져 있어도 쓸 수 있게, 실행 중에 앱을 다시 열면 청소 창을 띄운다.
+    func applicationShouldHandleReopen(_ sender: NSApplication, hasVisibleWindows flag: Bool) -> Bool {
+        openClean()
+        return false
+    }
+
     @objc private func toggle() {
         if popover.isShown { popover.performClose(nil); return }
         guard let b = item.button else { return }
